@@ -289,22 +289,44 @@ document.addEventListener('DOMContentLoaded', () => {
   const projectData = {
     vocab: {
       category: 'AI-Assisted Education',
-      title: 'Vocab Master',
-      description: 'An AI-driven vocabulary learning platform built with Flask and Firebase Firestore, featuring a responsive interface designed for desktop and mobile use.',
-      features: [
-        'AI-powered vocabulary suggestions and learning paths',
-        'Firebase Firestore for real-time data storage',
-        'Responsive design for desktop and mobile',
-        'Interactive vocabulary cards and quizzes',
-        'User progress tracking'
+      title: 'VocabWithJoy',
+      description: 'A full-stack gamified IELTS & English vocabulary platform built with Flask, Google Gemini AI, and Firebase Firestore — combining an AI IELTS Writing Assistant, 11 interactive word games, 3D flashcards, personalized starter packs, and installable PWA support across desktop, mobile, and Android. <a href="https://vocabwithjoy.onrender.com/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">Visit Live App ↗</a>',
+      screens: [
+        { title: 'Loading Screen', file: 'assets/projects/Voc1.jpg' },
+        { title: 'Vocabularies List', file: 'assets/projects/Voc2.jpg' },
+        { title: 'Important Notes', file: 'assets/projects/Vob3.jpg' },
+        { title: 'Add New Vocabulary With AI', file: 'assets/projects/Voc4.jpg' }
       ],
-      tech: ['Python', 'Flask', 'Firebase Firestore', 'AI Integration', 'HTML/CSS/JS', 'Responsive UI'],
-      contribution: 'Full-stack development including backend API design, AI integration for vocabulary generation, Firebase database architecture, and responsive frontend implementation.'
+      features: [
+        'AI Auto-Fill engine generating IPA pronunciation, English/Hindi/Gujarati meanings, synonyms, collocations, IELTS bands, and memory tricks',
+        'VocabWithJoy AI IELTS Writing Assistant (Band 6.0–9.0 target selector) supporting Task 1 chart image analysis & Task 2 brainstorming',
+        'Gamified Game Zone with 11 IELTS games including 60-Second Speed Quiz, LexiGrid Spelling Arena, 4x4/6x6 Word Search, Listening Challenge & Grammar Detective',
+        'XP progression, 10 achievement levels, daily streaks, Smart Revision weak-word mastery, and role-isolated EEC vs General leaderboards',
+        'Personalized per-user Word Packs, AI Topic Pack Generator & Word of the Day for General learners, plus 3D Flashcards, Quill.js Notes & UK/US audio',
+        'Installable PWA (Manifest & Root Service Worker), Light/Dark themes, Admin Trash & Analytics console, and PDF/Excel/CSV export'
+      ],
+      tech: [
+        'Python',
+        'Flask',
+        'Google Gemini AI',
+        'Firebase Auth & Firestore',
+        'HTML5 / CSS3 / JavaScript',
+        'Bootstrap 5',
+        'PWA & Service Worker',
+        'Quill.js & ReportLab'
+      ],
+      contribution: 'Led end-to-end full-stack engineering including Flask REST APIs, Google Gemini AI tutor & word-generation pipelines, role-isolated Firebase Firestore & Admin console architecture, gamified XP/leaderboard & drag-grid game engines, responsive Light/Dark UI, PWA packaging, and SEO deployment.'
     },
     cab: {
       category: 'Transportation Technology',
       title: 'Cab Booking System',
       description: 'A digital ride-booking application designed to connect passengers and drivers, with functionality focused on ride booking, driver tracking, and payment management.',
+      screens: [
+        { title: 'Home Page', file: 'assets/projects/Cab1.JPG' },
+        { title: 'Driver Tracking & Passenger Flow', file: 'assets/projects/Cab2.JPG' },
+        { title: 'About Us', file: 'assets/projects/Cab3.JPG' },
+        { title: 'Ride Booking & Map Interface', file: 'assets/projects/Cab4.JPG' }
+      ],
       features: [
         'Ride booking and scheduling interface',
         'Driver and passenger account management',
@@ -319,6 +341,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'AI-Assisted Healthcare',
       title: 'AI-Integrated Healthcare System',
       description: 'A healthcare application combining patient services with AI-oriented functionality, including chatbot assistance, appointment booking, patient management, and feedback collection.',
+      screens: [
+        { title: 'Login & Signup Page', file: 'assets/projects/Health4.JPG' },
+        { title: 'AI Medical Chatbot Assistant', file: 'assets/projects/Health1.JPG' },
+        { title: 'Home page', file: 'assets/projects/Health2.JPG' },
+        { title: 'Patient Portal & Appointments', file: 'assets/projects/Health3.JPG' }
+      ],
       features: [
         'AI chatbot for patient assistance',
         'Appointment booking and management',
@@ -326,18 +354,24 @@ document.addEventListener('DOMContentLoaded', () => {
         'Feedback collection system',
         'Health information resources'
       ],
-      tech: ['AI Chatbot', 'Patient Management', 'Appointment Booking', 'Feedback System'],
+      tech: ['Login & Signup Page', 'AI Chatbot', 'Patient Management', 'Appointment Booking'],
       contribution: 'AI chatbot integration, appointment booking system, patient management interface, and feedback collection module development.'
     },
     sporto: {
       category: 'E-commerce & Inventory Management',
       title: 'Sporto',
       description: 'A sports e-commerce platform featuring product browsing, shopping cart functionality, inventory management, role-based access, and order tracking.',
+      screens: [
+        { title: 'Admin Panel', file: 'assets/projects/spo2.JPG' },
+        { title: 'Super Admin Panel', file: 'assets/projects/Spo1.JPG' },
+        { title: 'Seller Panel Inventory Management Dashboard', file: 'assets/projects/spo3.JPG' },
+        { title: 'Customer Panel, Order Tracking & Delivery Status', file: 'assets/projects/spo4.jpg' }
+      ],
       features: [
         'Product catalog with browsing and search',
         'Shopping cart and checkout flow',
         'Inventory management dashboard',
-        'Role-based access control (admin, staff, customer)',
+        'Role-based access control (admin, super admin, staff, customer)',
         'Order tracking and history'
       ],
       tech: ['E-commerce', 'Inventory Management', 'Role-Based Access', 'Order Tracking'],
@@ -347,6 +381,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'Education Technology',
       title: 'Student Management System',
       description: 'A student management website designed to centralize student, faculty, and administrative records for educational institutions.',
+      screens: [
+        { title: 'Central Administrative Dashboard', file: 'assets/projects/Studentweb1.png' },
+        { title: 'Student Enrollment & Records', file: 'assets/projects/Studentweb2.png' },
+        { title: 'Faculty & Course Allocation', file: 'assets/projects/Studentweb3.png' },
+        { title: 'Academic Reports & Attendance', file: 'assets/projects/Studentweb4.png' }
+      ],
       features: [
         'Student record management',
         'Faculty information system',
@@ -361,6 +401,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'Android & AI-Assisted Education',
       title: 'STC Data Management',
       description: 'A mobile application combining educational assistance for students in Standards 7–12 with student data management, image-based problem solving, and voice interaction.',
+      screens: [
+        { title: 'Main Dashboard', file: 'assets/projects/Dashboard.jpeg' },
+        { title: 'Chatbot', file: 'assets/projects/chatbot.jpeg' },
+        { title: 'Student List', file: 'assets/projects/Student list.jpeg' },
+        { title: 'Student Records & Performance', file: 'assets/projects/Student profile.jpeg' }
+      ],
       features: [
         'Educational assistance for Standards 7–12',
         'Student data management system',
@@ -373,6 +419,68 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
+  // ============================================
+  // FULLSCREEN LIGHTBOX CONTROLLER
+  // ============================================
+  const lightbox = document.getElementById('imageLightbox');
+  const lightboxProjectName = document.getElementById('lightboxProjectName');
+  const lightboxScreenTitle = document.getElementById('lightboxScreenTitle');
+  const lightboxCounter = document.getElementById('lightboxCounter');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxClose = document.getElementById('lightboxClose');
+  const lightboxPrev = document.getElementById('lightboxPrev');
+  const lightboxNext = document.getElementById('lightboxNext');
+
+  let activeScreens = [];
+  let activeProjectTitle = '';
+  let activeLightboxIndex = 0;
+
+  function updateLightboxView() {
+    if (!activeScreens || activeScreens.length === 0) return;
+    const current = activeScreens[activeLightboxIndex];
+    if (lightboxImg) lightboxImg.src = current.file;
+    if (lightboxScreenTitle) lightboxScreenTitle.textContent = current.title;
+    if (lightboxProjectName) lightboxProjectName.textContent = activeProjectTitle;
+    if (lightboxCounter) lightboxCounter.textContent = `Screen ${activeLightboxIndex + 1} of ${activeScreens.length}`;
+  }
+
+  function openLightbox(projectTitle, screens, startIndex = 0) {
+    if (!lightbox || !screens || screens.length === 0) return;
+    activeScreens = screens;
+    activeProjectTitle = projectTitle;
+    activeLightboxIndex = startIndex;
+    updateLightboxView();
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+  }
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+  }
+
+  if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+  if (lightbox) {
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  if (lightboxPrev) {
+    lightboxPrev.addEventListener('click', (e) => {
+      e.stopPropagation();
+      activeLightboxIndex = (activeLightboxIndex - 1 + activeScreens.length) % activeScreens.length;
+      updateLightboxView();
+    });
+  }
+  if (lightboxNext) {
+    lightboxNext.addEventListener('click', (e) => {
+      e.stopPropagation();
+      activeLightboxIndex = (activeLightboxIndex + 1) % activeScreens.length;
+      updateLightboxView();
+    });
+  }
+
   // Open modal
   document.querySelectorAll('[data-modal]').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -383,7 +491,79 @@ document.addEventListener('DOMContentLoaded', () => {
       modalCategory.textContent = data.category;
       modalTitle.textContent = data.title;
 
+      const hasScreens = data.screens && data.screens.length > 0;
+
       let bodyHTML = `
+        ${hasScreens ? `
+          <div class="modal-gallery-section">
+            <button type="button" class="modal-gallery-toggle-btn" id="modalGalleryToggle" aria-expanded="false">
+              <div class="gallery-toggle-left">
+                <span class="gallery-toggle-icon">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/>
+                    <circle cx="9" cy="9" r="2"/>
+                    <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+                  </svg>
+                </span>
+                <span class="gallery-toggle-text">
+                  <strong>Project Screenshots (${data.screens.length} Screens)</strong>
+                  <small>Click to view interactive screens</small>
+                </span>
+              </div>
+              <div class="gallery-toggle-right">
+                <span class="gallery-badge" id="galleryToggleBadge">Show Previews</span>
+                <svg class="gallery-chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m6 9 6 6 6-6"/>
+                </svg>
+              </div>
+            </button>
+
+            <div class="modal-gallery-collapse" id="modalGalleryCollapse">
+              <div class="modal-gallery-inner">
+                <div class="gallery-hint-banner">
+                  <div class="hint-pill">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 15l6 6m-6-6a8 8 0 110-16 8 8 0 010 16z"/></svg>
+                    <span><strong>1 Click:</strong> Next Image</span>
+                  </div>
+                  <div class="hint-divider">•</div>
+                  <div class="hint-pill">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                    <span><strong>Double Click:</strong> Open Full Screen</span>
+                  </div>
+                </div>
+
+                <div class="interactive-screen-card" id="interactiveScreenCard" tabindex="0" role="button" aria-label="Project screen preview. Click for next, double click for full screen">
+                  <button type="button" class="card-fullscreen-trigger" id="cardFullscreenBtn" title="Double click card or click here for full screen">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/>
+                    </svg>
+                  </button>
+
+                  <div class="screen-panels-wrap">
+                    ${data.screens.map((scr, idx) => `
+                      <div class="screen-panel ${idx === 0 ? 'active' : ''}" data-index="${idx}">
+                        <img src="${scr.file}" alt="${data.title} - ${scr.title}" loading="lazy" />
+                      </div>
+                    `).join('')}
+                  </div>
+
+                  <div class="card-bottom-bar">
+                    <div class="screen-info">
+                      <span class="screen-counter-badge" id="screenCounterBadge">01 / 0${data.screens.length}</span>
+                      <span class="screen-name-label" id="screenNameLabel">${data.screens[0].title}</span>
+                    </div>
+                    <div class="screen-dots">
+                      ${data.screens.map((_, idx) => `
+                        <button type="button" class="screen-dot ${idx === 0 ? 'active' : ''}" data-index="${idx}" aria-label="Go to screen ${idx + 1}"></button>
+                      `).join('')}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        ` : ''}
+
         <div class="modal-section">
           <h4 class="modal-section-title">Overview</h4>
           <p>${data.description}</p>
@@ -407,6 +587,88 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
 
       modalBody.innerHTML = bodyHTML;
+
+      // Attach Interactive Screenshot listeners
+      if (hasScreens) {
+        const galleryToggle = modalBody.querySelector('#modalGalleryToggle');
+        const galleryCollapse = modalBody.querySelector('#modalGalleryCollapse');
+        const galleryBadge = modalBody.querySelector('#galleryToggleBadge');
+        const screenCard = modalBody.querySelector('#interactiveScreenCard');
+        const panels = modalBody.querySelectorAll('.screen-panel');
+        const dots = modalBody.querySelectorAll('.screen-dot');
+        const counterBadge = modalBody.querySelector('#screenCounterBadge');
+        const nameLabel = modalBody.querySelector('#screenNameLabel');
+        const fullscreenBtn = modalBody.querySelector('#cardFullscreenBtn');
+
+        let currentScreenIdx = 0;
+
+        function setScreen(idx) {
+          currentScreenIdx = idx;
+          panels.forEach((p, i) => p.classList.toggle('active', i === idx));
+          dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+          if (counterBadge) counterBadge.textContent = `0${idx + 1} / 0${data.screens.length}`;
+          if (nameLabel) nameLabel.textContent = data.screens[idx].title;
+        }
+
+        if (galleryToggle && galleryCollapse) {
+          galleryToggle.addEventListener('click', () => {
+            const isOpen = galleryCollapse.classList.toggle('open');
+            galleryToggle.classList.toggle('open', isOpen);
+            galleryToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            if (galleryBadge) galleryBadge.textContent = isOpen ? 'Hide Previews' : 'Show Previews';
+          });
+        }
+
+        dots.forEach(dot => {
+          dot.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const targetIdx = parseInt(dot.dataset.index, 10);
+            setScreen(targetIdx);
+          });
+        });
+
+        let cardClickTimeout = null;
+        if (screenCard) {
+          screenCard.addEventListener('click', (e) => {
+            if (e.target.closest('#cardFullscreenBtn') || e.target.closest('.screen-dot')) return;
+
+            if (cardClickTimeout) {
+              clearTimeout(cardClickTimeout);
+              cardClickTimeout = null;
+            }
+            cardClickTimeout = setTimeout(() => {
+              const nextIdx = (currentScreenIdx + 1) % data.screens.length;
+              setScreen(nextIdx);
+              cardClickTimeout = null;
+            }, 220);
+          });
+
+          screenCard.addEventListener('dblclick', (e) => {
+            if (e.target.closest('.screen-dot')) return;
+            if (cardClickTimeout) {
+              clearTimeout(cardClickTimeout);
+              cardClickTimeout = null;
+            }
+            openLightbox(data.title, data.screens, currentScreenIdx);
+          });
+
+          screenCard.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              const nextIdx = (currentScreenIdx + 1) % data.screens.length;
+              setScreen(nextIdx);
+            }
+          });
+        }
+
+        if (fullscreenBtn) {
+          fullscreenBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            openLightbox(data.title, data.screens, currentScreenIdx);
+          });
+        }
+      }
+
       modal.classList.add('open');
       document.body.style.overflow = 'hidden';
       modalClose.focus();
@@ -415,6 +677,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Close modal
   function closeModal() {
+    closeLightbox();
     modal.classList.remove('open');
     document.body.style.overflow = '';
   }
@@ -426,6 +689,25 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   document.addEventListener('keydown', (e) => {
+    if (lightbox && lightbox.classList.contains('open')) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeLightbox();
+        return;
+      }
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        activeLightboxIndex = (activeLightboxIndex + 1) % activeScreens.length;
+        updateLightboxView();
+        return;
+      }
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        activeLightboxIndex = (activeLightboxIndex - 1 + activeScreens.length) % activeScreens.length;
+        updateLightboxView();
+        return;
+      }
+    }
     if (e.key === 'Escape' && modal.classList.contains('open')) {
       closeModal();
     }
