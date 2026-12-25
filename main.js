@@ -384,8 +384,8 @@ document.addEventListener('DOMContentLoaded', () => {
       screens: [
         { title: 'Central Administrative Dashboard', file: 'assets/projects/Studentweb1.png' },
         { title: 'Student Enrollment & Records', file: 'assets/projects/Studentweb2.png' },
-        { title: 'Faculty & Course Allocation', file: 'assets/projects/Studentweb3.png' },
-        { title: 'Academic Reports & Attendance', file: 'assets/projects/Studentweb4.png' }
+        { title: 'Students Examination Marks', file: 'assets/projects/Studentweb3.png' },
+        { title: 'Student Fee Records', file: 'assets/projects/Studentweb4.png' }
       ],
       features: [
         'Student record management',
